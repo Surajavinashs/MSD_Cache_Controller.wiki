@@ -1,9 +1,15 @@
 0 read data request to L1 data cache
+
 1 write data request  to L1  data  cache
+
 2 instruction fetch (a read request  to L1 instruction cache)
+
 3 invalidate command from L2 
+
 4 data request from L2 (in response to snoop)
+
 8 clear the cache and reset all state (and statistics)
+
 9 print contents and state of the cache (allow subsequent trace activity)
 
 
