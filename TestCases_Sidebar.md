@@ -14,7 +14,13 @@
 
 
 Feel free to edit test cases:
-1. LI - Instr/Data Cache Hit
+
+Mode 0 (read):
+1. L1 - Instr/Data Cache Hit
+2. L1 - Instr/Data Cache Miss
+     2.a. 
+
+1. L1 - Instr/Data Cache Hit
 2. L1 - Instr Cache Miss 
     2.a. L1 - Instr Cache Empty - Check for inclusive - Read to L1 Cache means - L2 needs to be updated with same addr
     2.b. L2 - Instr Cache Miss - Eviction process:
