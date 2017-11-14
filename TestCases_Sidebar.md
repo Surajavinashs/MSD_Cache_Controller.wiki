@@ -16,17 +16,15 @@
 Feel free to edit test cases:
 
 Mode 0 (read):
-1. L1 - Instr/Data Cache Hit
-2. L1 - Instr/Data Cache Miss
-     2.a. 
+1. L1 - Data Cache Hit
+2. L1 - Data Cache Miss
+     2.a. L1 - Instr Cache Empty - Check for inclusive - Read to L1 Cache means - L2 needs to be updated with same addr
+     2.b. L2 - Instr Cache Full - Eviction process : 
+             2.b.1 - Write Back the evicted line to L2.
 
-1. L1 - Instr/Data Cache Hit
-2. L1 - Instr Cache Miss 
-    2.a. L1 - Instr Cache Empty - Check for inclusive - Read to L1 Cache means - L2 needs to be updated with same addr
-    2.b. L2 - Instr Cache Miss - Eviction process:
-         2.b.1 - Write Back the evicted to L2 if modifie
-
-3. L1 - Data Cache Miss
-    3.a.
-
-               
+Mode 1 ( write ) : 
+1. L1 - Data Cache Hit
+2. L1 - Data Cache Miss
+     2.a. L1 - Instr Cache Empty - Write to L2 as well due to inclusive
+     2.b. L2 - Instr Cache Full - Eviction process:
+              2.b.1 
